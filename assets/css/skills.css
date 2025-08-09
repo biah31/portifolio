@@ -1,0 +1,17 @@
+.hard{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    
+}
+
+.img {
+    width: 80px;
+    height:40px;
+}
+
+.soft {
+    display: flex;
+    flex-direction: column;
+}
